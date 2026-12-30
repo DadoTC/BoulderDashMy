@@ -1,4 +1,5 @@
 ;; SCREEN.ASM - Gestione dello schermo
+	!zone screen
 
 init_screen:
 		lda  #COLOR_BLACK

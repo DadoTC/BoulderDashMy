@@ -1,4 +1,5 @@
 ;; CONSTANTS.ASM - Costanti del programma
+	!zone constant
 
 ;; Memoria video
 SCREEN_RAM = $0400

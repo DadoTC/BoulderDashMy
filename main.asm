@@ -1,4 +1,5 @@
 ;; MAIN.ASM - Programma principale
+	!zone main
 		
 	!source "constants.asm"
 
@@ -12,12 +13,12 @@ redraw:
 		jsr  draw_world
 		jsr  draw_player
 
-main_loop:
+.main_loop
 		jsr  read_keyboard
 		cmp  #MOVED
 		beq  redraw
 		cmp  #KEY_Q
-		bne  main_loop
+		bne  .main_loop
 
 		jsr  init_screen
 		rts                  ; Ritorna al BASIC

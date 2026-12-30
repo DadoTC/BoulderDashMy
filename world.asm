@@ -1,6 +1,7 @@
 ;; WORLD.ASM - Definizione del mondo di gioco
 ;; 0 = spazio libero, 1 = muro
 ;; Ogni riga contiene 40 caselle
+	!zone world
 
 world_line_1:
 	!byte  1, 1, 1, 1, 1, 1, 1, 1, 1, 1

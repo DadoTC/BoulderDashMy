@@ -1,4 +1,6 @@
 ;; KEYBOARD.ASM - Restituisce in A NO_MOVE, MOVED oppure KEY_Q
+	!zone keyboard
+
 read_keyboard:
 		jsr  GETIN
 		cmp  #KEY_Q
